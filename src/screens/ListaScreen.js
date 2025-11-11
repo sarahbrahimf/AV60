@@ -52,37 +52,43 @@ return () => unsubscribe();
     );
   }
   const styles = StyleSheet.create({
-    container:{
+    container: {
       flex: 1,
       padding: 15,
-      backgroundColor: '#b388eb'
+      backgroundColor: '#ffffff' // fundo branco
     },
-    title:{
-      fontWeight:'bold',
+  
+    title: {
+      fontWeight: 'bold',
       marginBottom: 20,
-      textAlign: 'center'
+      textAlign: 'center',
+      color: '#002f6c' // azul marinho
     },
-    produto:{
+  
+    produto: {
       fontSize: 18,
-      fontWeight: 'bold'
+      fontWeight: 'bold',
+      color: '#002f6c' // azul marinho
     },
-    itemContainer:{
+  
+    itemContainer: {
       padding: 20,
-      backgroundColor: '#3e8ff',
+      backgroundColor: '#ff6600', // laranja Itaú
       borderBottomWidth: 1,
-      borderBlockColor: '#ccc'
+      borderBottomColor: '#cccccc' // cinza claro
     },
-    precoproduto:{
+  
+    precoproduto: {
       fontSize: 16,
-      color: '#555555ff',
+      color: '#002f6c', // azul marinho
       marginTop: 5
     },
-
+  
     noData: {
       textAlign: 'center',
       fontSize: 16,
-      color: 'black',
+      color: '#002f6c', // azul marinho
       marginTop: 50
     }
-
-})
+  });
+  

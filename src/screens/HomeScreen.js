@@ -3,7 +3,7 @@ import { StyleSheet, Text, View, TouchableOpacity } from "react-native";
 export default function HomeScreen({navigation}) {
     return (
       <View style={styles.container}>
-        <Text style={styles.title}>Bem Vindo !</Text>
+        <Text style={styles.title}>Banco Itaú</Text>
                 <Text style={styles.title}>Cadastro de Usuarios</Text>
 
 
@@ -25,33 +25,35 @@ export default function HomeScreen({navigation}) {
     );
   }
 
-  const styles=StyleSheet.create({
-    container:{
-      flex:1,
-      justifyContent:'center',
-      alignItems:'center',
-      backgroundColor: '#b388eb'
+  const styles = StyleSheet.create({
+    container: {
+      flex: 1,
+      justifyContent: 'center',
+      alignItems: 'center',
+      backgroundColor: '#ffffff' // fundo branco
     },
-
-    title:{
+  
+    title: {
       fontSize: 25,
-      fontWeight:'bold',
-      marginTop:40,
-      marginBottom: 20
+      fontWeight: 'bold',
+      marginTop: 40,
+      marginBottom: 20,
+      color: '#002f6c' // azul marinho
     },
-
-    styleButtom:{
-      backgroundColor: '#2e1065',
+  
+    styleButtom: {
+      backgroundColor: '#ff6600', // laranja Itaú
       padding: 15,
       width: '80%',
       alignItems: 'center',
-      marginBottom:20
+      marginBottom: 20,
+      borderRadius: 8
     },
-
-    buttomText:{
-      color: '#fff',
+  
+    buttomText: {
+      color: '#ffffff', // branco
       fontSize: 18,
       fontWeight: 'bold'
     }
-
-  })
+  });
+  

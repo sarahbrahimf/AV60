@@ -233,35 +233,36 @@ export default function DetalhesScreen({route, navigation}) {
   const styles = StyleSheet.create({
     container: {
       flex: 1,
-      padding:25,
-      backgroundColor: "#b388eb"
+      padding: 25,
+      backgroundColor: "#ffffff" // fundo branco
     },
-
-    title:{
-      fontSize:25,
+  
+    title: {
+      fontSize: 25,
       fontWeight: "bold",
-      marginBottom:20,
-      textAlign: "center"
+      marginBottom: 20,
+      textAlign: "center",
+      color: "#002f6c" // azul marinho
     },
-    
-    label:{
+  
+    label: {
       fontSize: 20,
       fontWeight: "bold",
-      color: "#333",
+      color: "#002f6c", // azul marinho
       marginBottom: 5
     },
-
-    input:{
-      borderWidth:1,
-      borderColor: "#9c27b0",
+  
+    input: {
+      borderWidth: 1,
+      borderColor: "#ff6600", // laranja
       borderRadius: 10,
       padding: 8,
-      marginBottom:10,
-      backgroundColor:"#f3e8ff"
-    
+      marginBottom: 10,
+      backgroundColor: "#fff5eb" // tom claro de laranja
     },
-
-    botoes:{
-      marginTop:10
-    },
+  
+    botoes: {
+      marginTop: 10
+    }
   });
+  

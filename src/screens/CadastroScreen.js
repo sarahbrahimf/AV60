@@ -164,36 +164,36 @@ export default function CadastroUsuario() {
   }
 
   const styles = StyleSheet.create({
-    container:{
+    container: {
       padding: 20,
       flex: 1,
-      backgroundColor: "#b388eb"
+      backgroundColor: "#ffffff", // fundo branco
     },
-    styleText:{
+    styleText: {
       marginBottom: 5,
       marginTop: 15,
       fontWeight: "bold",
-      color: "#2e1065",
-      
+      color: "#002f6c", // azul marinho
     },
-    input:{
-      height:40,
-      borderColor: "#9c27b0",
+    input: {
+      height: 40,
+      borderColor: "#ff6600", // laranja
       borderWidth: 1,
-      paddingHorizontal:10,
-      marginBottom:10,
+      paddingHorizontal: 10,
+      marginBottom: 10,
       borderRadius: 5,
-      backgroundColor: "#f3e8ff"
+      backgroundColor: "#fff5eb", // tom claro de laranja para contraste
     },
     buttonContainer: {
-    backgroundColor: "#6a0dad",
-    padding: 12,
-    borderRadius: 8,
-    alignItems: "center",
-    marginTop: 10,
-  },
-  buttonText: {
-    color: "white",
-    fontWeight: "bold",
-  },
+      backgroundColor: "#ff6600", // laranja Itaú
+      padding: 12,
+      borderRadius: 8,
+      alignItems: "center",
+      marginTop: 10,
+    },
+    buttonText: {
+      color: "#ffffff", // branco
+      fontWeight: "bold",
+    },
   });
+  
